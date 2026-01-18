@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Courier New', monospace;
+}
+
+body {
+  background: black;
+  color: #00ffcc;
+  overflow: hidden;
+  height: 100vh;
+}
+
+/* Matrix canvas */
+#matrix {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+/* Top name */
+.top-name {
+  position: absolute;
+  top: 20px;
+  width: 100%;
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 4px;
+  opacity: 0.25;
+  color: #00ffcc;
+}
+
+/* Center content */
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 1.8s ease;
+}
+
+.pfp {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 2px solid #00ffcc;
+  margin-bottom: 20px;
+}
+
+.code-name {
+  font-size: 42px;
+  letter-spacing: 6px;
+  margin-bottom: 10px;
+}
+
+.roles {
+  font-size: 14px;
+  opacity: 0.8;
+  letter-spacing: 1px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* LOADER */
+#loader {
+  position: fixed;
+  inset: 0;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.loader-box {
+  text-align: center;
+  color: #00ffcc;
+}
+
+.loader-box h1 {
+  letter-spacing: 6px;
+  margin-bottom: 10px;
+}
+
+.loader-box p {
+  font-size: 12px;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+.bar {
+  width: 220px;
+  height: 6px;
+  border: 1px solid #00ffcc;
+}
+
+.progress {
+  height: 100%;
+  width: 0%;
+  background: #00ffcc;
+  animation: load 2.5s linear forwards;
+}
+
+@keyframes load {
+  to { width: 100%; }
+}
+
+#main {
+  display: none;
+}
